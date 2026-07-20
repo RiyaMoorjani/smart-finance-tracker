@@ -1,31 +1,10 @@
-# 💰 Smart Finance Tracker
+#  Smart Finance Tracker
 
 A Python + Streamlit personal finance app with AI-powered spending analysis, financial health scoring, and smart investment advice.
 
 ---
 
-## 🚀 How to Run
-
-### 1. Install dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 2. (Optional) Load demo data
-```bash
-python seed_data.py
-```
-
-### 3. Launch the app
-```bash
-streamlit run app.py
-```
-
-Then open http://localhost:8501 in your browser.
-
----
-
-## 📁 Project Structure
+##  Project Structure
 
 ```
 finance_tracker/
@@ -41,7 +20,7 @@ finance_tracker/
 
 ---
 
-## 🧠 Features
+## Features
 
 | Feature | Description |
 |---|---|
@@ -54,7 +33,7 @@ finance_tracker/
 
 ---
 
-## 📊 Tech Stack
+## Tech Stack
 
 - **UI**: Streamlit
 - **Data**: Pandas, NumPy, SQLite
@@ -63,7 +42,7 @@ finance_tracker/
 
 ---
 
-## 🎯 Financial Score Pillars (0–25 each)
+## Financial Score Pillars (0–25 each)
 
 1. **Savings Rate** — Target ≥ 20% of income  
 2. **Investment Mix** — Target 10–30% (sweet spot)  
